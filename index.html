@@ -1468,7 +1468,7 @@ void main(){ vRay = uFwd + uRight * (aP.x * uTanFx) + uUp * (aP.y * uTanF); gl_P
 const skyFS = `#version 300 es
 precision highp float;
 in vec3 vRay;
-uniform vec3 uSunDir, uSkyCol, uHorizCol, uFogCol, uSunCol;
+uniform vec3 uCamPos, uSunDir, uSkyCol, uHorizCol, uFogCol, uSunCol;
 uniform float uNight, uTime;
 out vec4 o;
 float h21(vec2 p){ return fract(sin(dot(p, vec2(127.1, 311.7))) * 43758.5453); }
